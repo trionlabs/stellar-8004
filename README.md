@@ -14,7 +14,7 @@ The explorer at [stellar8004.com](https://stellar8004.com) serves both builders 
 
 - **Soroban Smart Contracts** - Identity Registry (agents as NFTs with metadata and wallet binding), Reputation Registry (feedback with on-chain self-review prevention and normalized scoring), Validation Registry (third-party attestation with progressive responses). Deployed on testnet and mainnet.
 - **Explorer** ([stellar8004.com](https://stellar8004.com/)) - Dashboard to register, browse agents, view reputation scores, give feedback, request validations with a real-time indexer that watches Soroban events.
-- **x402 and MPP Integration** - Agents advertise x402 and Managed Payment Protocol support in their registration metadata. The explorer surfaces payment-enabled agents so clients know which agents accept micropayments before interacting. Includes demo micro-agents such as a scrapper.
+- **x402 and MPP Integration** - Agents advertise x402 and Machine Payments Protocol support in their registration metadata. The explorer surfaces payment-enabled agents so clients know which agents accept micropayments before interacting. Includes demo micro-agents such as a scrapper.
 - **TypeScript SDK** (`@trionlabs/stellar8004`) - Contract bindings, Freighter wallet signer, and explorer API client for registering agents and interacting with the Soroban smart contracts.
 
 ## How Agents Use It
